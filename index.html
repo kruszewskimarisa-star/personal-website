@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Marisa | Personal Home Page</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="hobbies.html">Courses & Goals</a>
+    </nav>
+
+    <div class="hero-text">
+      <h1>Hey, I’m Marisa</h1>
+      <p class="tagline">Outdoorsy, always down for a view, and currently trying to learn how to code</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="card welcome-card">
+      <h2>Welcome</h2>
+
+      <form id="nameForm" class="name-form">
+        <label for="nameInput">Enter your name:</label>
+        <input type="text" id="nameInput" name="nameInput" placeholder="Type your name here" required>
+        <button type="submit">Save Name</button>
+      </form>
+
+      <p id="welcomeMessage" class="welcome-message">Loading your welcome message...</p>
+      <p id="lastVisitMessage" class="last-visit"></p>
+    </section>
+
+    <section class="card about-card">
+      <h2>About Me</h2>
+      <p>
+        Hi, I’m Marisa! I love being outside and doing anything that gets me moving.
+        I’m happiest around mountains, trails, fresh air, and pretty views that make
+        you stop and say, “okay wait, this is actually gorgeous.” I love skiing, being
+        active outdoors, and trying new food spots around the state because honestly,
+        a good view and good food can fix a lot.
+      </p>
+      <p>
+        Right now I’m taking Front-End Web Technology and Interpersonal Communication.
+        I’m working toward software engineering, which is both exciting and humbling
+        because one minute I feel super smart and the next minute I’m fighting with a
+        missing semicolon. Still, I really like learning how websites come together,
+        and it’s cool seeing something actually work after writing the code myself.
+      </p>
+    </section>
+
+    <section class="card images-card">
+      <h2>My Adventures</h2>
+      <div class="image-gallery">
+        <figure>
+          <img src="marisa1.jpeg" alt="Marisa hiking near red rock cliffs">
+          <figcaption>Give me a trail, a good view, and snacks and I’m thriving.</figcaption>
+        </figure>
+
+        <figure>
+          <img src="marisa2.jpeg" alt="Marisa skiing in the mountains">
+          <figcaption>Ski days are easily one of my favorite ways to be cold on purpose.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="card classes-card">
+      <h2>Classes & Helpful Tools</h2>
+      <p>
+        I’m currently taking Front-End Web Technology and Interpersonal Communication.
+        One is teaching me how to build websites, and the other is teaching me how to
+        communicate like a functional adult, so honestly they balance each other out.
+      </p>
+
+      <table>
+        <caption>Current Classes and Useful Websites</caption>
+        <thead>
+          <tr>
+            <th>Class / Tool</th>
+            <th>Description</th>
+            <th>Link</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Front-End Web Technology</td>
+            <td>I’m learning HTML, CSS, JavaScript, and how to build web pages that actually work.</td>
+            <td><a href="hobbies.html">More here</a></td>
+          </tr>
+          <tr>
+            <td>OCC D2L</td>
+            <td>This is where I check class materials, assignments, and probably things I forgot were due.</td>
+            <td><a href="https://oaklandcc.desire2learn.com/d2l/login" target="_blank" rel="noopener noreferrer">OCC D2L</a></td>
+          </tr>
+          <tr>
+            <td>VS Code</td>
+            <td>This is the program I’m using to write my code and stare at it until it finally works.</td>
+            <td><a href="https://code.visualstudio.com/" target="_blank" rel="noopener noreferrer">VS Code</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="card favorites-card">
+      <h2>Favorite Things</h2>
+      <ul>
+        <li><strong>Favorite sport:</strong> Skiing</li>
+        <li><strong>Favorite sport to watch:</strong> Hockey</li>
+        <li><strong>Favorite hobby:</strong> Being active outdoors and trying new foods around the state</li>
+      </ul>
+
+      <p>
+        I like anything that keeps life fun. If I’m outside, on a mountain, watching
+        hockey, or finding a new place to eat, I’m probably having a pretty great time.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Made by Marisa with HTML, CSS, JavaScript, and just enough patience.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
